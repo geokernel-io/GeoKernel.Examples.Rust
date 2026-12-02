@@ -7,11 +7,11 @@ GeoKernel validates it, the plan is shown before anything runs, steps that chang
 your confirmation of that exact plan, and every executed workflow can be undone and is
 recorded with hash-chained provenance. Rust port of the Qt `AgentMapAssistant` example.
 
-The native window's control panel holds the requests and the Run, Confirm and run, Discard,
-Undo last and Provenance buttons; the conversation log shows plans and results. The
-window's agent session (`window.agent(&runtime)`) keeps its undo journal and provenance
-while the window stays usable between calls; the LLM call (`Runtime::propose`) runs on a
-worker thread with its own runtime so the window keeps responding.
+The SDK agent panel (roadmap AGT-05) is docked next to the map with
+`window.add_agent_panel(&runtime, {groundingNotes, preparedPlans})`: the Try list, the
+conversation, the plan preview with Run / Confirm and run and Discard, Undo last and
+Provenance.... The panel plans on a worker thread, so the window keeps responding; the
+example's own code only loads the layers and pumps events.
 
 ## Requirements and run
 
@@ -25,6 +25,11 @@ $env:GEOKERNEL_RUST_SOURCE = "D:\projects\GeoKernel.Rust"
 $env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
 .\run.ps1 -Release
 ```
+
+`.\run.ps1 -Smoke` drives the panel through the six prepared requests with
+`window.agent_panel_command` (confirming the two that change data), undoes the last one,
+prints one line per request and exits with 0 when everything ran. It always uses the
+prepared plans (`"llm": false`).
 
 Without the patch, geokernel 1.5.40 from crates.io does not compile this example
 (`ViewerWindow::agent` is missing). The `Cargo.lock` is not committed while the dependency
@@ -56,13 +61,13 @@ notes from `agent-demo.json` — no feature data.
 1. The map shows a synthetic neighbourhood: 352 buildings (`ref`, `use`, `floors`,
    `year_built`, `status`), 4 schools, 3 parks and 16 streets.
 2. Pick a request under **Try** and click **Ask**, or type one and click **Send**.
-3. The conversation log lists every step of the plan with its category, effects and
+3. The **Plan** box lists every step of the plan with its category, effects and
    parameters before anything runs. A plan that fails validation is rejected with the reason.
-4. **Run** is enabled for read-only and view-only plans. Plans that change or delete data
-   enable **Confirm and run** instead, which passes that plan's `planId` as the confirmation.
+4. **Run** executes read-only and view-only plans. Plans that change or delete data show
+   **Confirm and run**, which passes that plan's `planId` as the confirmation.
 5. Results follow in the log: tables row by row, measurements with units, feature counts.
 6. **Undo last** reverts every step of the most recent workflow.
-7. **Provenance** lists the hash-chained execution records.
+7. **Provenance...** shows the hash-chained execution records.
 
 Edits only apply to result layers in memory; the GeoJSON files are never modified. The data
 is a synthetic, deterministic neighbourhood shared with the Qt, .NET, Python and Electron

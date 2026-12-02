@@ -1,4 +1,4 @@
-param([switch]$Release)
+param([switch]$Release, [switch]$Smoke)
 # Runs the example against GeoKernel.Rust sources and a native runtime with the agent API:
 #   $env:GEOKERNEL_RUST_SOURCE = "D:\projects\GeoKernel.Rust"
 #   $env:GEOKERNEL_BIN         = "D:\projects\GeoKernel\outputs\build\Release"
@@ -13,6 +13,7 @@ if ($env:GEOKERNEL_RUST_SOURCE) {
     $arguments = @('--config', "patch.crates-io.geokernel.path='$crate'") + $arguments
 }
 if ($Release) { $arguments += '--release' }
+if ($Smoke) { $arguments += @('--', '--smoke') }
 if (-not $env:QT_PLUGIN_PATH) { $env:QT_PLUGIN_PATH = $env:GEOKERNEL_BIN }
 $env:Path = "$env:GEOKERNEL_BIN;$env:Path"
 & $cargoPath @arguments
