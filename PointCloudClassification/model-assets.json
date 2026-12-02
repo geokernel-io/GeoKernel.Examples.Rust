@@ -1,0 +1,14 @@
+{
+  "url": "https://pub-00d214f25f754884b22349c19ac37bbf.r2.dev/geokernel-models/geokernel-fractal-pointcloud-7cl-onnx-v1.zip",
+  "archive": "geokernel-fractal-pointcloud-7cl-onnx-v1.zip",
+  "cache": "fractal-pointcloud-7cl-onnx-v1",
+  "bytes": 7346200,
+  "sha256": "b0d357e4477dd09b58f18eee57e72d461c030865886787d4be01981a43b94fcc",
+  "files": {
+    "ATTRIBUTION.txt": "d6ee10c73fbb2a8249aa0380cd62fd574638c9337e55d3db42cd90bd5a9076a8",
+    "LICENSE.txt": "d0e106a7eb13cb9e25e7cc3ab10519212da2ddde55f0d65cbb41ba0247fa8f52",
+    "model.onnx": "f587edb46a07ff15d840cdc3a1ac944a4f8e1f2c20ff1dbfaa3a03449c380ce6",
+    "MODEL_CARD.md": "05f61844c5ea05bea4949f35b0064af91e854fbc80bda9ee8ebdfda2bd6404d9",
+    "pointcloud-classifier.json": "3ad47a36f7ec0ee1cbbe4129cedf4043a6d58155864cbac2143a3dbd3c02cae2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/geokernel-io/GeoKernel.SampleData/releases/download/v1/zurich_pointcloud_classification_v1.zip",
+  "archive": "zurich_pointcloud_classification_v1.zip",
+  "cache": "zurich-pointcloud-classification-v1",
+  "bytes": 6384751,
+  "sha256": "ff3e6a01dd831ee4a81a02ed9fa75f988de287fe3a13a1465e72c46ddaf92bc8",
+  "files": {
+    "ATTRIBUTION.txt": "9f0ee4cac246fc80185c863ca47ab8157a8f0e7779aa26a189a3c310d2419c65",
+    "zurich_2677_1251_crop.laz": "f7fcbc641d07f8490c0393959b2e755cadde6cc0d9d5940ca2d1e8088c531ac6"
+  }
+}

@@ -29,6 +29,14 @@ provenance): the same plan gives the same result, bad proposals never run, confi
 exact plan and the provenance record shows any change. Needs geokernel newer than 1.5.40.
 See [AgentPlannerBasics instructions](AgentPlannerBasics/README.md).
 
+## PointCloudClassification
+
+From `PointCloudClassification`, set `GEOKERNEL_RUST_SOURCE` and `GEOKERNEL_BIN`, then run
+`./run.ps1 -Release`. Classify every point of an aerial LiDAR crop (Zurich, swissSURFACE3D) with a
+GeoKernel AI model on CPU or CUDA; AI and source classes in the native 3D viewer, per-class points
+and IoU against the provider's classes. Needs geokernel newer than 1.5.40.
+See [PointCloudClassification instructions](PointCloudClassification/README.md).
+
 ## TextPromptChangeDetection
 
 From `TextPromptChangeDetection`, set `GEOKERNEL_RUST_SOURCE` and `GEOKERNEL_BIN`, then run
