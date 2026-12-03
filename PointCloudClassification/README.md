@@ -8,12 +8,10 @@ on a worker thread) and the Viewer3D point preview (`GeoKernel3D_LoadPointCloud`
 
 ## Run
 
-The point cloud classifier ships after geokernel **1.5.40**. Until the next release, patch in the
-GeoKernel.Rust sources and use a native runtime that contains it:
+Uses the published geokernel **1.5.41** crate. `run.ps1` downloads the matching
+Windows x64 SDK from GitHub Releases on first use, checks its SHA-256 and runs the example:
 
 ```powershell
-$env:GEOKERNEL_RUST_SOURCE = "<GeoKernel.Rust checkout>"
-$env:GEOKERNEL_BIN = "<GeoKernel runtime folder>"
 ./run.ps1 -Release
 ```
 

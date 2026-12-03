@@ -15,14 +15,11 @@ example's own code only loads the layers and pumps events.
 
 ## Requirements and run
 
-Requires Windows x64, Rust/Cargo with the MSVC toolchain and a valid GeoKernel license. The
-agent API ships after geokernel **1.5.40**; until that release, run against the
-GeoKernel.Rust sources and a native runtime built from source. This example has its own
-Cargo workspace; `run.ps1` patches in the sources for the run:
+Requires Windows x64, Rust/Cargo with the MSVC toolchain and a valid GeoKernel license.
+Uses the published geokernel **1.5.41** crate. `run.ps1` downloads the matching
+Windows x64 SDK from GitHub Releases on first use, checks its SHA-256 and runs the example:
 
 ```powershell
-$env:GEOKERNEL_RUST_SOURCE = "D:\projects\GeoKernel.Rust"
-$env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
 .\run.ps1 -Release
 ```
 
@@ -30,10 +27,6 @@ $env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
 `window.agent_panel_command` (confirming the two that change data), undoes the last one,
 prints one line per request and exits with 0 when everything ran. It always uses the
 prepared plans (`"llm": false`).
-
-Without the patch, geokernel 1.5.40 from crates.io does not compile this example
-(`ViewerWindow::agent` is missing). The `Cargo.lock` is not committed while the dependency
-is patched; it will be pinned like the other standalone examples after the release.
 
 ## Planner: offline demo or an LLM
 

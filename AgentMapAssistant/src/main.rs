@@ -9,7 +9,7 @@
 //! `cargo run [-- --smoke]`: --smoke drives the panel through the six prepared requests with
 //! `window.agent_panel_command`, prints one line per request and exits.
 //!
-//! Needs geokernel with the agent panel (newer than 1.5.40).
+//! Needs geokernel with the agent panel (1.5.41 or newer).
 use geokernel::{Runtime, ViewerWindow};
 use serde_json::{json, Value};
 use std::{

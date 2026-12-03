@@ -18,7 +18,9 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
 name = "geokernel"
-version = "1.5.40"
+version = "1.5.41"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f39df5cec24821cb71e1c9bb605ecc2f19feba4e942ac8241d73a27240acb22d"
 dependencies = [
  "geokernel-sys",
  "serde",
@@ -27,7 +29,9 @@ dependencies = [
 
 [[package]]
 name = "geokernel-sys"
-version = "1.5.40"
+version = "1.5.41"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ac077629029730dbe7eafc8e8f3a7f6bc873dfb96745c287d7ee861244dc1224"
 dependencies = [
  "libloading",
 ]

@@ -5,7 +5,7 @@
 //! index returns the most similar records that pass all three filters and counts what each filter
 //! rejected. Rust port of the Qt example.
 //!
-//! Needs geokernel with `Runtime::embedding_index` (newer than 1.5.40).
+//! Needs geokernel with `Runtime::embedding_index` (1.5.41 or newer).
 //! `spatial-embedding-search [--smoke]` (--smoke: three searches that each show one filter, print, quit)
 use geokernel::{EmbeddingIndex, Extent, Runtime, ViewerWindow};
 use serde_json::{json, Value};

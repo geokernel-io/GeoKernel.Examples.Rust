@@ -4,7 +4,7 @@
 //! pixels are then sent to that provider). geokernel `VlmAssistant`, C ABI `GeoKernelVlmAssistant_*`.
 //! Rust port of the Qt example.
 //!
-//! Needs geokernel with the VLM assistant API (newer than 1.5.40): `ViewerWindow::vlm_assistant`.
+//! Needs geokernel with the VLM assistant API (1.5.41 or newer): `ViewerWindow::vlm_assistant`.
 //! `vlm-image-qa [--smoke]` (--smoke: describe the houses, mark cars (and ask), print, quit).
 //! GEOKERNEL_FLORENCE2_PACKAGE (florence2.geokernel.json of an extracted package) skips the model download.
 use geokernel::{Extent, Runtime, ViewerWindow, VlmAssistant};

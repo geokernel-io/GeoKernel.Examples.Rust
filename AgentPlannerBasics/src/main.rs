@@ -8,7 +8,7 @@
 //! that shows any change made to it. The lessons run offline with prepared proposals; your own
 //! requests need an LLM (GEOKERNEL_LLM_PROVIDER). Rust port of the Qt example.
 //!
-//! Needs geokernel with the agent API (newer than 1.5.40): `window.agent`, `Runtime::propose`,
+//! Needs geokernel with the agent API (1.5.41 or newer): `window.agent`, `Runtime::propose`,
 //! `GisAgent::verify_provenance`.
 use geokernel::{Runtime, ViewerWindow};
 use serde_json::{json, Value};

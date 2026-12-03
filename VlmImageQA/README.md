@@ -8,12 +8,10 @@ the full answer.
 
 ## Run
 
-The VLM assistant API ships after geokernel **1.5.40**. Until then, patch in the GeoKernel.Rust
-sources:
+Uses the published geokernel **1.5.41** crate. `run.ps1` downloads the matching
+Windows x64 SDK from GitHub Releases on first use, checks its SHA-256 and runs the example:
 
 ```powershell
-$env:GEOKERNEL_RUST_SOURCE = "D:\projects\GeoKernel.Rust"
-$env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
 .\run.ps1 -Release
 ```
 

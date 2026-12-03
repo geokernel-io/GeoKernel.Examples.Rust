@@ -4,7 +4,7 @@
 //! heat map of the most similar cells and outlines the best separated matches (geokernel
 //! `SimilaritySearch`, C ABI `GeoKernelSimilarity_*`). Rust port of the Qt example.
 //!
-//! Needs geokernel with the find-similar API (newer than 1.5.40): `ViewerWindow::similarity_search`.
+//! Needs geokernel with the find-similar API (1.5.41 or newer): `ViewerWindow::similarity_search`.
 //! `similarity-search [--smoke]` (--smoke: search the solar park, print the result, quit)
 use geokernel::{Extent, Runtime, SimilaritySearch, ViewerWindow};
 use serde_json::{json, Value};

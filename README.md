@@ -15,55 +15,55 @@ Choose an example directory and run it with the included Cargo configuration or 
 
 ## AgentMapAssistant
 
-From `AgentMapAssistant`, set `GEOKERNEL_RUST_SOURCE` and `GEOKERNEL_BIN`, then run
+From `AgentMapAssistant`, run
 `./run.ps1 -Release`. Ask for map operations in plain language; an LLM (or the offline demo's
 prepared plans) proposes a workflow DSL v2 plan that GeoKernel validates, previews, runs after
-confirmation when it changes data, undoes and records with hash-chained provenance. Needs
-geokernel newer than 1.5.40. See [AgentMapAssistant instructions](AgentMapAssistant/README.md).
+confirmation when it changes data, undoes and records with hash-chained provenance. Uses the published SDK
+1.5.41. See [AgentMapAssistant instructions](AgentMapAssistant/README.md).
 
 ## AgentPlannerBasics
 
-From `AgentPlannerBasics`, set `GEOKERNEL_RUST_SOURCE` and `GEOKERNEL_BIN`, then run `./run.ps1 -Release`.
+From `AgentPlannerBasics`, run `./run.ps1 -Release`.
 Five lessons send map requests through the planner one stage at a time (proposal, validation, execution,
 provenance): the same plan gives the same result, bad proposals never run, confirmation is bound to one
-exact plan and the provenance record shows any change. Needs geokernel newer than 1.5.40.
+exact plan and the provenance record shows any change. Uses the published SDK 1.5.41.
 See [AgentPlannerBasics instructions](AgentPlannerBasics/README.md).
 
 ## PointCloudClassification
 
-From `PointCloudClassification`, set `GEOKERNEL_RUST_SOURCE` and `GEOKERNEL_BIN`, then run
+From `PointCloudClassification`, run
 `./run.ps1 -Release`. Classify every point of an aerial LiDAR crop (Zurich, swissSURFACE3D) with a
 GeoKernel AI model on CPU or CUDA; AI and source classes in the native 3D viewer, per-class points
-and IoU against the provider's classes. Needs geokernel newer than 1.5.40.
+and IoU against the provider's classes. Uses the published SDK 1.5.41.
 See [PointCloudClassification instructions](PointCloudClassification/README.md).
 
 ## TextPromptChangeDetection
 
-From `TextPromptChangeDetection`, set `GEOKERNEL_RUST_SOURCE` and `GEOKERNEL_BIN`, then run
+From `TextPromptChangeDetection`, run
 `./run.ps1 -Release`. Type what to look for ("building", "greenhouse") and see where it appeared
 and disappeared between two dates or over a 9-date series, with a timeline, a QA review queue and
-GeoPackage export (SAM 3, objects tracked from date to date). Needs geokernel newer than 1.5.40.
+GeoPackage export (SAM 3, objects tracked from date to date). Uses the published SDK 1.5.41.
 See [TextPromptChangeDetection instructions](TextPromptChangeDetection/README.md).
 
 ## SimilaritySearch
 
-From `SimilaritySearch`, set `GEOKERNEL_RUST_SOURCE` and `GEOKERNEL_BIN`, then run
+From `SimilaritySearch`, run
 `./run.ps1 -Release`. Pick a solar park, lake, town or field (or click the map) and rank every
 80 m cell of Flevoland by AlphaEarth embedding similarity, with a heat map and ranked matches.
-Needs geokernel newer than 1.5.40. See [SimilaritySearch instructions](SimilaritySearch/README.md).
+Uses the published SDK 1.5.41. See [SimilaritySearch instructions](SimilaritySearch/README.md).
 
 ## SpatialEmbeddingSearch
 
-From `SpatialEmbeddingSearch`, set `GEOKERNEL_RUST_SOURCE` and `GEOKERNEL_BIN`, then run `./run.ps1 -Release`.
+From `SpatialEmbeddingSearch`, run `./run.ps1 -Release`.
 Search AlphaEarth embeddings of the Netherlands (3 years, 2 UTM zones) for places like a seed place, limited
-to one CRS, extent and time span, with the records each filter rejected. Needs geokernel newer than 1.5.40.
+to one CRS, extent and time span, with the records each filter rejected. Uses the published SDK 1.5.41.
 See [SpatialEmbeddingSearch instructions](SpatialEmbeddingSearch/README.md).
 
 ## VlmImageQA
 
-From `VlmImageQA`, set `GEOKERNEL_RUST_SOURCE` and `GEOKERNEL_BIN`, then run `.\run.ps1 -Release`.
+From `VlmImageQA`, run `.\run.ps1 -Release`.
 Pick an area of an aerial photo; Florence-2 describes it and marks objects named in plain language on this
-computer, and a remote vision model (optional) answers questions about it. Needs geokernel newer than 1.5.40.
+computer, and a remote vision model (optional) answers questions about it. Uses the published SDK 1.5.41.
 See [VlmImageQA instructions](VlmImageQA/README.md).
 
 ## DsmToDtm

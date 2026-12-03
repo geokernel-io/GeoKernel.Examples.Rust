@@ -5,7 +5,7 @@
 //! date; each interval's changes go through a QA review queue and the accepted ones are saved.
 //! Rust port of the Qt example.
 //!
-//! Needs geokernel with the change task API (newer than 1.5.40): `Runtime::change_tasks`.
+//! Needs geokernel with the change task API (1.5.41 or newer): `Runtime::change_tasks`.
 //! `text-prompt-change-detection [--smoke]` (--smoke: run the demo area, print the result, quit)
 use geokernel::{present_on, ChangeTask, ChangeTasks, Extent, Runtime, ViewerWindow};
 use serde_json::{json, Value};
